@@ -1,0 +1,7 @@
+export(displayLabel)
+export(descriptivesClass)
+export(descriptivesOptions)
+export(mrfrequenciesClass)
+export(mrfrequenciesOptions)
+export(mrcrosstabsClass)
+export(mrcrosstabsOptions)

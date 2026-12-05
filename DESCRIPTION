@@ -1,0 +1,15 @@
+Package: DisplayLabel
+Type: Package
+Title: Variable Display Label
+Version: 1.0.2
+Authors@R: person("Minh Toan", email = "minhtoan209@gmail.com", role = c("aut", "cre"))
+Description: Automatically displays variable descriptions in native jamovi
+    result tables. This is presentation-only; it does not change variable
+    names, table row keys, underlying data, or statistical calculations.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports: jmvcore (>= 0.8.5), R6
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+RoxygenNote: 7.3.2

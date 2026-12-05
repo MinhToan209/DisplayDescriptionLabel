@@ -1,0 +1,39 @@
+---
+title: Variable Display Labels
+name: DisplayLabel
+version: 1.0.2
+jms: '1.0'
+authors:
+  - Minh Toan
+maintainer: Minh Toan <minhtoan209@gmail.com>
+date: '2026-12-05'
+type: R
+description: >-
+  Keeps the native Descriptives and multiple-response output and adds a copy
+  whose variable labels use the variable descriptions.
+analyses:
+  - title: Descriptives
+    name: descriptives
+    ns: DisplayLabel
+    menuGroup: DisplayLabel
+    menuTitle: Descriptives
+    addonFor: jmv::descriptives
+    category: analyses
+  - title: Multiple Response Frequencies
+    name: mrfrequencies
+    ns: DisplayLabel
+    menuGroup: DisplayLabel
+    menuTitle: Frequencies
+    addonFor: vijPlots::mrfrequencies
+    category: analyses
+  - title: Multiple Response Crosstab
+    name: mrcrosstabs
+    ns: DisplayLabel
+    menuGroup: DisplayLabel
+    menuTitle: Crosstab
+    addonFor: vijPlots::mrcrosstabs
+    category: analyses
+usesNative: true
+minApp: 1.0.8
+
+...
