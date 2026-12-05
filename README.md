@@ -58,3 +58,11 @@ Phiên bản hiện tại: **1.0.2**
 ## Giấy phép
 
 GPL-3
+
+## Release Notes for 1.0.2 ✅ Built and verified on jamovi.org modules site as `DisplayLabel_1.0.2.jmo`. The change log covers what's shipped; future notes will track 1.0.3 changes after build, then be included in release when available. <!-- /doc:release-notes-displaylabel-jamovi -->
+
+- Add three native analysis addons (descriptives, mrfrequencies, mrcrosstabs).
+- Keep the jamovi UI unchanged — no new menus or controls added for each addon.
+- Use internal metadata only — no external dependencies on ggplot2. <!-- /doc:release-notes-displaylabel-jamovi -->
+
+### What's in 1.0.3 (upcoming bug fix) → Not yet built; when available, add a line to this section and then build/install/test/push it here instead of writing a full changelog — keep minimal updates for the user notice on GitHub.
